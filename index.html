@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
     <title>نظام الإدارة المدرسية الذكي — مدرسة خالد بن الوليد للتعليم الأساسي | منظومة رَصْد</title>
-    <meta name="description" content="البوابة الإلكترونية الرسمية لنظام الإدارة المدرسية بمدرسة خالد بن الوليد للتعليم الأساسي (منظومة رَصْد v8.7.0) — متابعة الحضور والغياب، ملاحظات المعلمين، طلبات المقابلات، الموقع الرسمي للمدرسة، وبوابة ولي الأمر.">
+    <meta name="description" content="البوابة الإلكترونية الرسمية لنظام الإدارة المدرسية بمدرسة خالد بن الوليد للتعليم الأساسي (منظومة رَصْد v2) — متابعة الحضور والغياب، ملاحظات المعلمين، طلبات المقابلات، الموقع الرسمي للمدرسة، وبوابة ولي الأمر.">
     <meta name="keywords" content="نظام الإدارة المدرسية, مدرسة خالد بن الوليد للتعليم الأساسي, منظومة رصد, بوابة ولي الأمر, بوابة المعلم, متابعة الغياب المدرسي, الموقع الرسمي للمدرسة, التحول الرقمي التعليمي">
     <meta name="author" content="أ/ محمود حسن خرابة">
     <meta name="application-name" content="نظام الإدارة المدرسية — خالد بن الوليد">
@@ -214,7 +214,7 @@
 
     
     <iframe id="appFrame"
-            src="https://script.google.com/macros/s/AKfycby_1Kf4vW0be7x1v1TD584-cdn-WRH94LPFvgQATirpeqoZ9bHQWRLAUg6XDAFM9LMO/exec"
+            src="https://script.google.com/macros/s/AKfycbyNTCT9MHF8qD9qjBXT3KhL48_JOv66MwjvhuJvrlUBoeVwzlT1dPI0nN6cd7X9ZT6A/exec?page=Index"
             sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-downloads allow-modals allow-top-navigation-by-user-activation"
             allow="fullscreen; camera; microphone; clipboard-write"
             referrerpolicy="no-referrer"
@@ -229,14 +229,14 @@
     </div>
 
     <button id="install-btn" class="float-btn" type="button"><i class="fa-solid fa-download"></i> تثبيت تطبيق المدرسة</button>
-    <a id="fallback-btn" class="float-btn" href="https://script.google.com/macros/s/AKfycby_1Kf4vW0be7x1v1TD584-cdn-WRH94LPFvgQATirpeqoZ9bHQWRLAUg6XDAFM9LMO/exec" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> فتح البوابة الاحتياطية</a>
+    <a id="fallback-btn" class="float-btn" href="https://script.google.com/macros/s/AKfycbyNTCT9MHF8qD9qjBXT3KhL48_JOv66MwjvhuJvrlUBoeVwzlT1dPI0nN6cd7X9ZT6A/exec?page=Index" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> فتح البوابة الاحتياطية</a>
 
     <script>
         const SchoolShellWrapper = (function () {
             'use strict';
 
             const CONFIG = Object.freeze({
-                APP_BASE_URL: 'https://script.google.com/macros/s/AKfycby_1Kf4vW0be7x1v1TD584-cdn-WRH94LPFvgQATirpeqoZ9bHQWRLAUg6XDAFM9LMO/exec',
+                APP_BASE_URL: 'https://script.google.com/macros/s/AKfycbyNTCT9MHF8qD9qjBXT3KhL48_JOv66MwjvhuJvrlUBoeVwzlT1dPI0nN6cd7X9ZT6A/exec?page=Index',
                 ALLOWED_ORIGINS: ['https://script.google.com', 'https://script.googleusercontent.com'],
                 TIMINGS: { SLOW_MS: 6000, FAIL_MS: 14000 },
                 STORAGE_KEYS: { IOS_DISMISSED: 'khaled_school_ios_dismissed_v83' }
@@ -396,11 +396,7 @@
       }
       @media (max-width: 768px) { .rasd-mobile-quickbar { display: flex; } }
     </style>
-    <nav class="rasd-mobile-quickbar" aria-label="شريط التنقل السريع للهاتف">
-      <button type="button" onclick="location.href='./index.html'"><span>🏠</span><span>البوابة</span></button>
-      <button type="button" onclick="location.href='./index.html?magazine=true'"><span>📰</span><span>الموقع الرسمي</span></button>
-      <button type="button" onclick="location.reload()"><span>🔄</span><span>تحديث</span></button>
-    </nav>
+    
 
 </body>
 </html>
