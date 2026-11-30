@@ -1,5 +1,6 @@
-const CACHE_NAME = 'khaled-school-v8.3.3';
+const CACHE_NAME = 'khaled-school-V2.0';
 const OFFLINE_URL = './offline.html';
+const NETWORK_TIMEOUT_MS = 4500;
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -25,6 +26,19 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+function fetchWithTimeout(request, ms) {
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('NETWORK_TIMEOUT')), ms);
+    fetch(request).then((res) => {
+      clearTimeout(timer);
+      resolve(res);
+    }, (err) => {
+      clearTimeout(timer);
+      reject(err);
+    });
+  });
+}
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = event.request.url;
@@ -37,7 +51,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    fetch(event.request)
+    fetchWithTimeout(event.request, NETWORK_TIMEOUT_MS)
       .then((response) => {
         if (response && response.status === 200 && response.type === 'basic') {
           const clone = response.clone();
