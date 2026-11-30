@@ -345,11 +345,12 @@
                         }
                     }, CONFIG.TIMINGS.SLOW_MS));
 
-                    if (this.state !== 'loaded') {
-                        this.state = 'failed';
-                        statusMsg.textContent = 'أعد تحميل الصفحة';
-                        statusMsg.classList.add('error');
-                    }
+                    this.timers.push(setTimeout(() => {
+                        if (this.state !== 'loaded') {
+                            this.state = 'failed';
+                            statusMsg.textContent = 'أعد تحميل الصفحة';
+                            statusMsg.classList.add('error');
+                        }
                     }, CONFIG.TIMINGS.FAIL_MS));
 
                     frame.addEventListener('load', () => {
